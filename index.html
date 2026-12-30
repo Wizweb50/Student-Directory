@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Directory</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -15,6 +16,17 @@
   </header>
 
   <main class="container">
+    <section class="search-section" aria-label="Search students">
+      <label for="student-search" class="sr-only">Search students by name or roll number</label>
+      <input
+        type="search"
+        id="student-search"
+        class="search-input"
+        placeholder="Search by name or roll number..."
+        autocomplete="off"
+      >
+    </section>
+
     <section class="directory-grid" aria-label="Student list">
       <article class="student-card">
         <div class="card-header">
@@ -24,7 +36,7 @@
         <dl class="student-details">
           <div class="detail-row">
             <dt>Roll Number</dt>
-            <dd>SE-2024-012</dd>
+            <dd class="student-roll">SE-2024-012</dd>
           </div>
           <div class="detail-row">
             <dt>Department</dt>
@@ -41,7 +53,7 @@
         <dl class="student-details">
           <div class="detail-row">
             <dt>Roll Number</dt>
-            <dd>CS-2024-045</dd>
+            <dd class="student-roll">CS-2024-045</dd>
           </div>
           <div class="detail-row">
             <dt>Department</dt>
@@ -58,7 +70,7 @@
         <dl class="student-details">
           <div class="detail-row">
             <dt>Roll Number</dt>
-            <dd>DS-2024-019</dd>
+            <dd class="student-roll">DS-2024-019</dd>
           </div>
           <div class="detail-row">
             <dt>Department</dt>
@@ -75,7 +87,7 @@
         <dl class="student-details">
           <div class="detail-row">
             <dt>Roll Number</dt>
-            <dd>EE-2024-087</dd>
+            <dd class="student-roll">EE-2024-087</dd>
           </div>
           <div class="detail-row">
             <dt>Department</dt>
@@ -92,7 +104,7 @@
         <dl class="student-details">
           <div class="detail-row">
             <dt>Roll Number</dt>
-            <dd>AI-2024-031</dd>
+            <dd class="student-roll">AI-2024-031</dd>
           </div>
           <div class="detail-row">
             <dt>Department</dt>
@@ -109,7 +121,7 @@
         <dl class="student-details">
           <div class="detail-row">
             <dt>Roll Number</dt>
-            <dd>SE-2024-064</dd>
+            <dd class="student-roll">SE-2024-064</dd>
           </div>
           <div class="detail-row">
             <dt>Department</dt>
@@ -118,6 +130,7 @@
         </dl>
       </article>
     </section>
+    <p id="no-results" class="no-results" hidden>No students found matching your search.</p>
   </main>
 
   <footer class="site-footer">
